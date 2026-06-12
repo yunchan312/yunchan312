@@ -5,7 +5,7 @@
 
 <a href="https://flying-chokeberry-02e.notion.site/HOME-061d51c247f34f74b3b3d68aa270011f?pvs=4">[![My Skills](https://skillicons.dev/icons?i=notion)](https://skillicons.dev)</a>
 <a href="https://www.instagram.com/9uccichann/">[![My Skills](https://skillicons.dev/icons?i=instagram)](https://skillicons.dev)</a>
-- 🌐 I'm currently learning Computer Science, **Front-end**.
+- 🌐 I'm Fullstack Engineer
 - 💌 How to reach me : phenomenal312@naver.com
 - Blog : https://velog.io/@yunchan312/posts
 
